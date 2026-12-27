@@ -75,8 +75,6 @@ This dashboard helps organizations:
 - Improve HR planning and decision-making.
 - Track recruitment and workforce trends.
 
-## 🖼️ Dashboard Preview
-
 ## 📊 HR Analytics Dashboard Preview
 
 <p align="center">
