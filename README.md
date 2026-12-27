@@ -77,13 +77,17 @@ This dashboard helps organizations:
 
 ## 🖼️ Dashboard Preview
 
-![HR Analytics Dashboard](images/HR-Analytics-Dashboard.png)
+## 📊 HR Analytics Dashboard Preview
+
+<p align="center">
+  <img src="HR_4.webp" alt="HR Analytics Dashboard" width="100%">
+</p>
 
 ## 👩‍💻 Author
 
 **Ussri Chowdhury**
 
-Aspiring Data Analyst | Power BI | SQL | Excel
+ Data Analyst | Power BI | SQL | Excel
 
 📍 Chattogram, Bangladesh
 
