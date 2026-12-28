@@ -78,7 +78,7 @@ This dashboard helps organizations:
 ## 📊 HR Analytics Dashboard Preview
 
 <p align="center">
-  <img src="HR_4.webp" alt="HR Analytics Dashboard" width="100%">
+  <img src="HR_4.png" alt="HR Analytics Dashboard" width="100%">
 </p>
 
 ## 👩‍💻 Author
